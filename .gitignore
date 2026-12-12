@@ -1,0 +1,38 @@
+# Keep credentials and browser encryption stores out of future commits.
+**/application-secret.yml
+**/database-local.properties
+**/.env
+**/.env.local
+**/key.properties
+**/*.jks
+**/*.keystore
+**/*.p12
+**/*.pfx
+**/*.pem
+**/chrome-device/
+**/*.sqlite-wal
+**/*.sqlite-shm
+
+# Private deployment credentials and runtime state
+**/application-secret*.yml
+**/application-secret*.yaml
+**/application-docker.properties
+**/.env*
+!**/*.example
+!**/*.sample
+**/.docker/
+**/deployment-private/
+**/private/
+**/secrets/
+**/id_rsa*
+**/id_ed25519*
+**/config.json
+**/local.properties
+**/google-services.json
+
+# build output
+**/build/
+**/.dart_tool/
+**/.gradle/
+**/out/
+*.iml
